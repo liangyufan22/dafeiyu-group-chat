@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-group-chat"
+version = "0.1.0"
+description = "群聊系统：防 @ 错人、频率限制、台阶式发言与冷却的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_group_chat"]
